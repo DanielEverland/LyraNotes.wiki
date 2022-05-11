@@ -14,7 +14,7 @@ EDataValidationResult ULyraGamePhaseAbility::IsDataValid(TArray<FText>& Validati
 	if (!GamePhaseTag.IsValid())
 	{
 		Result = EDataValidationResult::Invalid;
-			ValidationErrors.Add(LOCTEXT("GamePhaseTagNotSet", "GamePhaseTag must be set to a tag representing the current phase."));
+		ValidationErrors.Add(LOCTEXT("GamePhaseTagNotSet", "GamePhaseTag must be set to a tag representing the current phase."));
 	}
 
 	return Result;
