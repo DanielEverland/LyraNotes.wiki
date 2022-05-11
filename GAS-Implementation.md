@@ -1,3 +1,5 @@
+# Abilities
+
 # Game Phases
 Phases (Warmup, Playing, PostGame, etc.) are implemented using `GameplayAbility` where each phase is identified using a unique `GameplayTag` (`ShooterGame.GamePhase.PostGame`).
 
