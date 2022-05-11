@@ -1,6 +1,6 @@
 # AbilitySet
 
-In Lyra, items can be comprised of several GAs, GEs and Attributes. `AbilitySet` will automatically apply all of these when granting an item.
+In Lyra, items can be comprised of several GAs, GEs and Attributes. `AbilitySet` will automatically apply all of these when granting an item and remove them when the set is removed
 
 # Abilities
 Abilities are defined entirely using assets and do not contain any custom blueprint code.
@@ -11,6 +11,10 @@ Definitions specify behaviour for a given item using an array of `Fragments`. Ea
 ## Equipment Definition
 
 Defines which GAs to grant and which actors to represent the item visually
+
+## Weapon Instance (WeaponInstance_)
+
+Since weapons are comprised of several GAs, this class defines a single instance of a given weapons. Calculates spread and stuff like that
 
 # Game Phases
 Phases (Warmup, Playing, PostGame, etc.) are implemented using `GameplayAbility` where each phase is identified using a unique `GameplayTag` (`ShooterGame.GamePhase.PostGame`).
