@@ -3,6 +3,8 @@ Check whether data on a blueprint is correctly set in `IsDataValid`. If `EDataVa
 
 ![image](https://user-images.githubusercontent.com/5272590/167805787-8ec72027-bb26-48f4-b2ef-a0b609ddb388.png)
 
+Example snippet from above screenshot:
+
 ```
 #if WITH_EDITOR
 EDataValidationResult ULyraGamePhaseAbility::IsDataValid(TArray<FText>& ValidationErrors)
