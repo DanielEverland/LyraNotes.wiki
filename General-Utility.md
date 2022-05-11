@@ -1,7 +1,7 @@
 # Validate Data
 Check whether data on a blueprint is correctly set in `IsDataValid`. If `EDataValidationResult::Invalid` is returned, the blueprint will fail to compile with an error specified in `ValidationErrors`
 
-![image](https://user-images.githubusercontent.com/5272590/167805596-a30165e0-e04c-4249-a824-245a515c7bf2.png)
+![image](https://user-images.githubusercontent.com/5272590/167805787-8ec72027-bb26-48f4-b2ef-a0b609ddb388.png)
 
 ```
 #if WITH_EDITOR
